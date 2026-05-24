@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Configuración general (body)
+   ========================================================================== */
+   body {
+    min-width: 1100px;
+    max-width: 1600px;
+    margin: 0 auto;
+    font-family: 'Inter', Arial, sans-serif;
+    font-family: 'Noto Serif', Times New Roman, sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+    color: #000000;
+    background-color: #FFFFFF;
+  }
+  
+  /* ==========================================================================
+     Encabezado (header)
+     ========================================================================== */
+  .header {
+    position: relative; /* Para el posicionamiento absoluto de elementos hijos */
+    min-height: 720px;
+    max-height: 800px;
+    height: 100vh;
+    background-color: #FFFFFF;
+    background-image: url('./images/background_header.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+  }
+  
+  /* 1. Logo */
+  .logo {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+  }
+  
+  /* 2-3. Navegación */
+  .nav {
+    position: absolute;
+    justify-content: space-between;
+    align-items: flex-start;
+    top: 30px;
+    right: 30px;
+  }
+  
+  .nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 20px;
+    color: #000000;
+  }
+  
+  /* 4. Título principal */
+  .header-title {
+    position: absolute;
+    top: 183px;
+    left: 80px;
+    max-width: 709px;
+    margin: 0;
+    font-family: 'Times New Roman';
+    font-style: italic;
+    font-weight: normal;
+    font-size: 58px;
+    line-height: 72px;
+    letter-spacing: -1px;
+    
+  }
+  
+  /* 5. Acento en el título */
+  .span-accent {
+    font-family: 'Noto Serif', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 400; 
+    font-size: 58px;
+    line-height: 72px;
+    color: #FF976B;
+  }
+  
+  /* 6. Descripción */
+  .header-description {
+    position: absolute;
+    top: 355px; 
+    left: 80px;
+    max-width: 683px;
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: normal;
+    font-size: 20px;
+    line-height: 30px;
+    font-style: normal;
+
+  }
+  
+  /* 7. Imagen del encabezado */
+  .header-image {
+    position: absolute;
+    top: 124px;
+    right: 30px;
+    width: 646px;
+    height: 568px;
+  }
+  
+  /* 8. Contenedor de información (horas y dirección) */
+  .header-info {
+    position: absolute;
+    bottom: 40px;
+    left: 80px;
+    right: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  
+  /* 9-12. Texto de información */
+  .info-text {
+    font-family: 'Inter', Arial, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    color: #6F6F6F;
+    margin: 0;
+  }
+  
+  .header-hours {
+    display: flex;
+    flex-direction: column;
+  }
+  
